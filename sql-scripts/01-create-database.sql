@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS twitch_api_django CHARACTER SET utf8mb4;
